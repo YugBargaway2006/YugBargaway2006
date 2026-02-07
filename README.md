@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working with Shipcube LLC on the AI team for providing AI powered automation solutions using Gemini Enterprises.<br>I'm currently learning best practices in Software Engineering and Architecture design principles.
+I'm currently learning best practices in Software Engineering and Architecture design principles.
 
 
 ## 🌐 Socials:
